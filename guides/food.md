@@ -38,6 +38,11 @@ Places that consistently deliver, good for a first trip or a safe choice.
 
 ---
 
+## Coffee, cafés & views
+
+- **Roof 325**: a historic building right on People's Square with a view down over the park from above. Good for a coffee or a snack when you're walking the square and want twenty quiet minutes.
+- **Starbucks Reserve Roastery** (Nanjing West Road, Jing'an): worth the stop even if you don't drink coffee, just for the live roaster and the 40-ton copper cask.
+
 ## Non-Asian
 
 - **Pirata**: cozy Spanish, better than Tomatito and Attica. This is the tapas pick.

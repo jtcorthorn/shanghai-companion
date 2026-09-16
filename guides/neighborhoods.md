@@ -57,6 +57,7 @@ Quieter, greener, more local.
 Where old industrial Shanghai meets cafés and contemporary art.
 
 - **Jing'an Temple**: the golden-roofed temple against the skyline.
+- **Zhangyuan**: a restored shikumen lane compound near West Nanjing Road, quieter and less commercial than Tianzifang. Good for an unhurried wander and a lunch stop.
 - **M50 Art District**: the contemporary art hub in old factory buildings.
 - **1000 Trees**: the greenery-covered mall, a piece of architecture in itself.
 - **The Creek & Mengqing Garden**: scenic riverside walking.

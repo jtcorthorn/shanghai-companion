@@ -26,6 +26,7 @@ No app to install. No sign-up. No cost. Built and curated by someone who has wal
 |---|---|
 | **`AI_COMPANION.md`** | The brain. Load this first; it tells any AI how to act as your Shanghai companion. |
 | **`guides/two-day-itinerary.md`** | The flagship. A complete, opinionated two-day route for understanding the city, not just ticking boxes. |
+| **`guides/long-weekend-itinerary.md`** | The three-day version, Friday to Sunday, for when you have a full weekend and want more room to stand still. |
 | **`guides/neighborhoods.md`** | The city by walkable area, plus the tested routes that string them together. |
 | **`guides/food.md`** | A curated restaurant list, organized by mood, cuisine, and budget. |
 | **`guides/practical-setup.md`** | VPN, e-SIM, wallet, and apps. Do these before you fly. |
