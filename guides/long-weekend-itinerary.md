@@ -30,13 +30,13 @@ Start at **People's Square**. If it's a weekend, the **Marriage Market** inside 
 
 From the square, walk **Nanjing East Road**, the iconic pedestrian shopping street that runs straight to the Bund. If you want a coffee or a snack along the way, **Roof 325** is worth the detour: it sits in a historic building with a view down over People's Square from above, a quiet spot to sit for twenty minutes above the noise.
 
-### Midday: the Bund and across to Pudong
+### Midday: the Bund by daylight
 
-Keep walking to the **Bund** itself. You don't need to wait for golden hour here, the colonial waterfront and the Pudong skyline across the river both read well in daylight too. When you reach the river, that's the moment to take a taxi across to **Pudong** if a lunch or another commitment is waiting on that side, or just to see the skyline from the tower side for a while.
+Keep walking to the **Bund** itself. You don't need to wait for golden hour here, the colonial waterfront and the Pudong skyline across the river both read well in daylight too. It's a good spot to pause for lunch nearby before the evening plan.
 
 ### Evening: Yu Garden after dark
 
-Once your afternoon commitments wrap up (aim to be free by early evening), head to **Yu Garden**. It's a classical Chinese garden that closes to the public around 4pm, but it's genuinely at its best lit up at night from outside, worth the walk even if you can't go in. If you haven't eaten yet, **The Fellas Terrace** is a good call nearby, Italian on a rooftop with a view, a solid way to close the day. From there, if anyone still has energy, it's an easy jump to a bar or a party to keep the night going.
+By early evening, head to **Yu Garden**. It's a classical Chinese garden that closes to the public around 4pm, but it's genuinely at its best lit up at night from outside, worth the walk even if you can't go in. If you haven't eaten yet, **The Fellas Terrace** is a good call nearby, Italian on a rooftop with a view, a solid way to close the day. From there, if anyone still has energy, it's an easy jump to a bar or a party to keep the night going.
 
 ---
 
