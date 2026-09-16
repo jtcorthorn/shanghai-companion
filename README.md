@@ -28,6 +28,8 @@ No app to install. No sign-up. No cost. Built and curated by someone who has wal
 | **`guides/two-day-itinerary.md`** | The flagship. A complete, opinionated two-day route for understanding the city, not just ticking boxes. |
 | **`guides/long-weekend-itinerary.md`** | The three-day version, Friday to Sunday, for when you have a full weekend and want more room to stand still. |
 | **`guides/neighborhoods.md`** | The city by walkable area, plus the tested routes that string them together. |
+| **`guides/more-options.md`** | The shortlist. Extra waterfront routes, a dawn walk, rooftops updated for 2026, food streets, and a half-day water town. |
+| **`guides/french-concession.md`** | Four routes through the old French Concession, with the history, the architecture and the stories that make the streets worth walking. |
 | **`guides/food.md`** | A curated restaurant list, organized by mood, cuisine, and budget. |
 | **`guides/practical-setup.md`** | VPN, e-SIM, wallet, and apps. Do these before you fly. |
 | **`data/validated-contacts.md`** | Real, vouched-for operators for what you cannot do alone, like a Great Wall guide. |
