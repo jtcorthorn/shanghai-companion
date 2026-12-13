@@ -1,14 +1,18 @@
-# The Shanghai Companion
+# Shanghai Companion
 
-Walk a neighborhood, choose a rainy afternoon stop or plan your first weekend in Shanghai. Start with a walk or use the free guides with an assistant that can read them.
+## [Mis paseos por Shanghái](https://jtcorthorn.github.io/shanghai-companion/)
 
-## Joyas escondidas de Shanghái · Guía en español
+Ocho paseos por la ciudad y una escapada a [Zhujiajiao](https://jtcorthorn.github.io/shanghai-companion/#ruta-9). Si tienen pocos días, yo partiría por la [Concesión Francesa](https://jtcorthorn.github.io/shanghai-companion/#ruta-1). Dejen [Yuyuan y el Bund](https://jtcorthorn.github.io/shanghai-companion/#ruta-8) para una noche, [Pudong en bici](https://jtcorthorn.github.io/shanghai-companion/#ruta-3) para un buen día y [People’s Square](https://jtcorthorn.github.io/shanghai-companion/#ruta-6) para el fin de semana.
 
-[Abrir la guía interactiva](https://jtcorthorn.github.io/shanghai-companion/)
+[Leer los paseos en texto](guides/paseos-por-shanghai.md) · [Dónde comer en el camino](https://jtcorthorn.github.io/shanghai-companion/#mesas) · [Otros 55 planes](https://jtcorthorn.github.io/shanghai-companion/#planes)
 
-**55 planes, 8 recorridos y una lista para llevar en el teléfono.** [Descarga el ZIP](https://github.com/jtcorthorn/shanghai-companion/archive/refs/heads/main.zip), descomprímelo y abre [index.html](index.html) en tu navegador. Busca en español o chino, filtra por barrio y guarda tus paradas. Descarga «Mi paseo» antes de salir. Fotos y fichas funcionan sin conexión. Los enlaces a fuentes externas requieren internet.
+Para salir sin conexión, [descarguen el ZIP](https://github.com/jtcorthorn/shanghai-companion/archive/refs/heads/main.zip), descomprímanlo y abran [index.html](index.html). Toquen una dirección en chino para copiarla. En «Mi paseo» pueden guardar rutas completas y paradas sueltas y descargar la lista como texto. Las fuentes externas requieren internet.
 
-## Choose your day
+## Start with the personal routes
+
+[Eight city routes and a half-day trip](guides/paseos-por-shanghai.md) are José Tomás Corthorn’s own picks, in Spanish. They include Chinese addresses, places to stop for food and small details like which floor to try at the water tower café in M50. Ask an assistant to translate the walk you choose, keeping the Chinese names and stop order.
+
+## More options in English
 
 - **First visit** · [Two days in Shanghai](guides/two-day-itinerary.md) or [a long weekend](guides/long-weekend-itinerary.md).
 - **A few hours** · [Walkable neighborhoods](guides/neighborhoods.md) and [four French Concession walks](guides/french-concession.md).
@@ -17,9 +21,9 @@ Walk a neighborhood, choose a rainy afternoon stop or plan your first weekend in
 
 ## Plan with an assistant
 
-Give the assistant [AI_COMPANION.md](AI_COMPANION.md) and the relevant guide. If it cannot open this repository, upload just those text files.
+Give the assistant [AI_COMPANION.md](AI_COMPANION.md) and [the personal routes](guides/paseos-por-shanghai.md). If it cannot open this repository, upload just those text files.
 
-> I have a rainy afternoon in Shanghai and want one museum and a short walk. Start with the neighborhood I am in. Give me the Chinese names, one backup and the opening or booking details I should verify.
+> I have one Saturday in Shanghai. Adapt the People’s Square walk for the day and the Bund walk for the evening. Keep the Chinese names. Tell me what needs a reservation and flag anything you could not verify.
 
 ## Contributing
 
