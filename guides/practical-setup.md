@@ -1,48 +1,17 @@
-# Before You Land: the Shanghai setup
+# Shanghai arrival checklist
 
-Get these done before you fly. Almost every frustration a first-time visitor hits traces back to skipping one of them. The order matters.
+Save your hotel address in Chinese, an offline route and a way to reach your host. Keep a second way to pay.
 
----
+## Getting online
 
-## The three non-negotiables
+Check with your carrier whether your phone supports roaming or a travel data plan in China, what it costs and whether you can receive verification texts. A compatible eSIM is one option. Shanghai has also documented [Wi-Fi and SIM services at its airports](https://english.shanghai.gov.cn/en-Latest-WhatsNew/20240506/98106a67e6d54bceba780d96d55768a2.html). Confirm current counter hours, identification requirements and device compatibility. Check the availability of apps you need and save essential information offline.
 
-### 1. VPN, installed before you land
+## Paying
 
-Inside China, most of the international internet does not work: Google, WhatsApp, Instagram, Gmail, and more. A VPN restores access. It **must be installed before you arrive**, because the app stores that carry VPNs are themselves hard to reach once you are inside.
+The city's [payment guide for international visitors](https://english.shanghai.gov.cn/en-PaymentMethods/20240313/6f4e58272f1a4cea9aec59c518915bdf.html) covers Alipay, Weixin Pay, bank cards and cash. Set up your preferred option through the official app. Check your bank's fees and whether the merchant accepts it. Keep some renminbi as a backup. Never post passport or card details to a public issue or an assistant.
 
-Reliable choices: **12VPX**, **AstrillVPN**. Install it, make an account, and test that it actually connects before you fly.
+## Getting around
 
-### 2. An e-SIM, so you are online on arrival
+Save Chinese place names in your notes. Check the final train for your particular route and look up the correct museum branch. In the Spanish [web guide](../index.html), use “Guardar” and download your list while it is still open.
 
-Services like **Holafly** let you buy an e-SIM in advance, so you are connected the moment you land instead of hunting for a SIM at the airport.
-
-### 3. Alipay or WeChat Pay, linked to your card
-
-This is the lifeline. In Shanghai you pay for almost everything by scanning a QR code: shops, restaurants, the metro, unlocking shared bikes, calling a Didi. Link an international credit card to **Alipay** (the essential one) or **WeChat Pay** (a good backup) **before traveling**. Without it, a huge part of daily life simply does not function for you.
-
----
-
-## The apps worth having
-
-### Payments and daily life
-- **Alipay**: the essential wallet: payments, metro, bike rentals, bills, QR scans.
-- **WeChat**: messaging, mini-programs, and a backup payment method.
-
-### Travel and transport
-- **Trip.com**: easy, English-friendly booking for flights, trains and hotels.
-- **Didi** (Mainland): the local Uber. Runs through Alipay or its own app.
-
-### Food and shopping
-- **Dianping**: China's Yelp, for restaurant reviews and ratings.
-- **Taobao**: the Amazon of China, where everything can be found.
-- **JD**: reliable e-commerce, strong for electronics and fast delivery.
-- **Pinduoduo**: group-buying app, often the cheapest for household and daily goods.
-
-### Connectivity
-- **12VPX** / **AstrillVPN**: the VPNs named above.
-
----
-
-## The one-line checklist
-
-Download every app, set up the accounts, link your card to Alipay, and test your VPN, all **before** you get on the plane. Do that and you skip the headaches that catch most first-time visitors.
+Sources consulted 13 December 2026. Airport counters, app support and merchant acceptance can change.

@@ -1,46 +1,25 @@
-# 🏙️ The Shanghai Companion
+# The Shanghai Companion
 
-**A free, open guide that turns any AI into your personal companion for experiencing Shanghai.**
+Walk a neighborhood, choose a rainy afternoon stop or plan your first weekend in Shanghai. Start with a walk or use the free guides with an assistant that can read them.
 
-Paste the link to this repo into your AI, or load these files into it, and it stops being a generic assistant and starts helping you move through Shanghai the way a friend who has lived there for years would: which side of the river the good light falls on, what hour to reach a place before the crowds, where to actually eat, and how to get set up so the city works for you from the moment you land.
+## Joyas escondidas de Shanghái · Guía en español
 
-No app to install. No sign-up. No cost. Built and curated by someone who has walked this city for years.
+[Abrir la guía interactiva](https://jtcorthorn.github.io/shanghai-companion/)
 
----
+**55 planes, 8 recorridos y una lista para llevar en el teléfono.** [Descarga el ZIP](https://github.com/jtcorthorn/shanghai-companion/archive/refs/heads/main.zip), descomprímelo y abre [index.html](index.html) en tu navegador. Busca en español o chino, filtra por barrio y guarda tus paradas. Descarga «Mi paseo» antes de salir. Fotos y fichas funcionan sin conexión. Los enlaces a fuentes externas requieren internet.
 
-## How to use it
+## Choose your day
 
-**The easiest way:** give your AI the link to this repository and say:
+- **First visit** · [Two days in Shanghai](guides/two-day-itinerary.md) or [a long weekend](guides/long-weekend-itinerary.md).
+- **A few hours** · [Walkable neighborhoods](guides/neighborhoods.md) and [four French Concession walks](guides/french-concession.md).
+- **Been here before?** · [More ideas to check](guides/more-options.md) and [where to eat](guides/food.md).
+- **Before you travel** · [Connectivity, payment options and backup plans](guides/practical-setup.md). Check openings, ticket rules and the last ride home for your dates.
 
-> "Use this as your guide and act as my Shanghai companion: https://github.com/jtcorthorn/shanghai-companion"
+## Plan with an assistant
 
-**Or load the files directly.** Download this repo (or just the files you want) and add them to your AI's context. Start with **`AI_COMPANION.md`**: that is the file that tells the AI how to behave. The rest are the knowledge it draws from.
+Give the assistant [AI_COMPANION.md](AI_COMPANION.md) and the relevant guide. If it cannot open this repository, upload just those text files.
 
-**Or just read them.** Every file here is also a guide a human can read directly. The AI layer is a bonus, not a requirement.
-
----
-
-## What is inside
-
-| File | What it is |
-|---|---|
-| **`AI_COMPANION.md`** | The brain. Load this first; it tells any AI how to act as your Shanghai companion. |
-| **`guides/two-day-itinerary.md`** | The flagship. A complete, opinionated two-day route for understanding the city, not just ticking boxes. |
-| **`guides/long-weekend-itinerary.md`** | The three-day version, Friday to Sunday, for when you have a full weekend and want more room to stand still. |
-| **`guides/neighborhoods.md`** | The city by walkable area, plus the tested routes that string them together. |
-| **`guides/more-options.md`** | The shortlist. Extra waterfront routes, a dawn walk, rooftops updated for 2026, food streets, and a half-day water town. |
-| **`guides/french-concession.md`** | Four routes through the old French Concession, with the history, the architecture and the stories that make the streets worth walking. |
-| **`guides/food.md`** | A curated restaurant list, organized by mood, cuisine, and budget. |
-| **`guides/practical-setup.md`** | VPN, e-SIM, wallet, and apps. Do these before you fly. |
-| **`data/validated-contacts.md`** | Real, vouched-for operators for what you cannot do alone, like a Great Wall guide. |
-
----
-
-## The one thing to do before you fly
-
-Three setup steps save you most first-timer headaches, and they have to be done **before** you land in China: install a **VPN**, get an **e-SIM**, and link your card to **Alipay**. Full detail in [`guides/practical-setup.md`](guides/practical-setup.md). Skip them and half of any good day in Shanghai gets complicated.
-
----
+> I have a rainy afternoon in Shanghai and want one museum and a short walk. Start with the neighborhood I am in. Give me the Chinese names, one backup and the opening or booking details I should verify.
 
 ## Contributing
 
@@ -58,6 +37,6 @@ This is a travel companion, and that is all it is trying to be. It is free and i
 
 ## License
 
-Released under [CC BY 4.0](LICENSE). Use it, share it, build on it. A credit back is appreciated.
+Released under [CC BY 4.0](LICENSE). Use it, share it, build on it. Credit the guide and note your changes. Photographs in the web guide carry their own licenses and credits in its footer.
 
 *Maintained by José Tomás Corthorn ([github.com/jtcorthorn](https://github.com/jtcorthorn)). Built from years of walking the city.*
