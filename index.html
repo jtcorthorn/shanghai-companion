@@ -878,10 +878,17 @@ html:not(.enhanced) .languages{display:none}
 @media(max-width:350px){.finder input[type=search]::placeholder{font-size:.9rem}}
 
 html:not(.enhanced) img[data-mirror]{display:none}
+</style><style>
+.mast-label .repo{display:inline-flex;align-items:center;gap:5px;color:var(--ink);font-weight:600;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px;min-height:36px;white-space:nowrap}
+.repo i{font-style:normal}
+.repo .es,html:lang(es) .repo .en{display:none}
+html:lang(es) .repo .es{display:inline}
+.mast-label .repo:hover{opacity:.7}
+@media(max-width:850px){.mast-label{align-items:flex-start;flex-direction:column;gap:0;padding-block:6px}.mast-label span{display:none}.mast-label .repo{min-height:28px;font-size:12px}}
 </style></head><body>
 <a class="skip" data-l10n="0" href="#rutas">Skip to the guide</a><header id="cover">
 <div class="mast cover-width">
-<div class="mast-label"><strong>Shanghai Companion</strong><span lang="zh">上海</span></div>
+<div class="mast-label"><strong>Shanghai Companion</strong><span lang="zh">上海</span><a class="repo" href="https://github.com/jtcorthorn/shanghai-companion" target="_blank" rel="noopener"><i class="en">View repository on GitHub</i><i class="es">Ver repositorio en GitHub</i><b aria-hidden="true">↗</b></a></div>
 <div class="switch"><a data-l10n="1" href="#rutas">My routes</a><a data-l10n="2" href="#viaje" id="mypass">My trip (0)</a><div aria-label="Language" class="languages" data-es-aria-label="Idioma" role="group"><button aria-label="English" aria-pressed="true" data-lang="en" lang="en" type="button">EN</button><span aria-hidden="true">/</span><button aria-label="Español" aria-pressed="false" data-lang="es" lang="es" type="button">ES</button></div></div>
 </div>
 <div class="cover-width" id="current">
