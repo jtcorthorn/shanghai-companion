@@ -1,16 +1,22 @@
 # Shanghai Companion
 
-## [Mis paseos por Shanghái](https://jtcorthorn.github.io/shanghai-companion/)
+## [My walks around Shanghai](https://jtcorthorn.github.io/shanghai-companion/?lang=en)
 
-Ocho paseos por la ciudad y una escapada a [Zhujiajiao](https://jtcorthorn.github.io/shanghai-companion/#ruta-9). Si tienen pocos días, yo partiría por la [Concesión Francesa](https://jtcorthorn.github.io/shanghai-companion/#ruta-1). Dejen [Yuyuan y el Bund](https://jtcorthorn.github.io/shanghai-companion/#ruta-8) para una noche, [Pudong en bici](https://jtcorthorn.github.io/shanghai-companion/#ruta-3) para un buen día y [People’s Square](https://jtcorthorn.github.io/shanghai-companion/#ruta-6) para el fin de semana.
+Eight city routes and a half-day trip to [Zhujiajiao](https://jtcorthorn.github.io/shanghai-companion/?lang=en#ruta-9). If you only have a few days, I’d start in the [former French Concession](https://jtcorthorn.github.io/shanghai-companion/?lang=en#ruta-1). Save an evening for [Yuyuan and the Bund](https://jtcorthorn.github.io/shanghai-companion/?lang=en#ruta-8), cycle along the [Pudong waterfront](https://jtcorthorn.github.io/shanghai-companion/?lang=en#ruta-3) on a fine day and visit [People’s Square](https://jtcorthorn.github.io/shanghai-companion/?lang=en#ruta-6) at the weekend.
 
-[Leer los paseos en texto](guides/paseos-por-shanghai.md) · [Dónde comer en el camino](https://jtcorthorn.github.io/shanghai-companion/#mesas) · [Otros 55 planes](https://jtcorthorn.github.io/shanghai-companion/#planes)
+[Read the walks as text](guides/shanghai-walks.md) · [Where to eat](https://jtcorthorn.github.io/shanghai-companion/?lang=en#mesas) · [55 more ideas](https://jtcorthorn.github.io/shanghai-companion/?lang=en#planes) · [Español](https://jtcorthorn.github.io/shanghai-companion/?lang=es)
 
-Para salir sin conexión, [descarguen el ZIP](https://github.com/jtcorthorn/shanghai-companion/archive/refs/heads/main.zip), descomprímanlo y abran [index.html](index.html). Toquen una dirección en chino para copiarla. En «Mi paseo» pueden guardar rutas completas y paradas sueltas y descargar la lista como texto. Las fuentes externas requieren internet.
+Tap a Chinese name to copy it. Save a route or an individual stop under **My trip**. Switch between EN and ES to take the same trip with you in either language. Selections stay in the current browser when local storage is available. Download your trip as text to take it to another device.
 
-## Start with the personal routes
+For the complete offline guide, [download the ZIP](https://github.com/jtcorthorn/shanghai-companion/archive/refs/heads/main.zip), unzip it and open [index.html](index.html) in a browser. It includes both languages and all the images. External links need a connection.
 
-[Eight city routes and a half-day trip](guides/paseos-por-shanghai.md) are José Tomás Corthorn’s own picks, in Spanish. They include Chinese addresses, places to stop for food and small details like which floor to try at the water tower café in M50. Ask an assistant to translate the walk you choose, keeping the Chinese names and stop order.
+## [Mis paseos por Shanghái](https://jtcorthorn.github.io/shanghai-companion/?lang=es)
+
+Ocho paseos por la ciudad y una escapada a [Zhujiajiao](https://jtcorthorn.github.io/shanghai-companion/?lang=es#ruta-9). Si tienen pocos días, yo partiría por la [Concesión Francesa](https://jtcorthorn.github.io/shanghai-companion/?lang=es#ruta-1). Dejen [Yuyuan y el Bund](https://jtcorthorn.github.io/shanghai-companion/?lang=es#ruta-8) para una noche, [Pudong en bici](https://jtcorthorn.github.io/shanghai-companion/?lang=es#ruta-3) para un buen día y [People’s Square](https://jtcorthorn.github.io/shanghai-companion/?lang=es#ruta-6) para el fin de semana.
+
+[Leer los paseos en texto](guides/paseos-por-shanghai.md) · [Dónde comer en el camino](https://jtcorthorn.github.io/shanghai-companion/?lang=es#mesas) · [Otros 55 planes](https://jtcorthorn.github.io/shanghai-companion/?lang=es#planes)
+
+Para salir sin conexión, [descarguen el ZIP](https://github.com/jtcorthorn/shanghai-companion/archive/refs/heads/main.zip), descomprímanlo y abran [index.html](index.html). Toquen una dirección en chino para copiarla. El selector EN / ES conserva el paseo guardado en este navegador. En «Mi paseo» pueden guardar rutas completas y paradas sueltas y descargar la lista como texto. Las fuentes externas requieren internet.
 
 ## More options in English
 
@@ -21,7 +27,7 @@ Para salir sin conexión, [descarguen el ZIP](https://github.com/jtcorthorn/shan
 
 ## Plan with an assistant
 
-Give the assistant [AI_COMPANION.md](AI_COMPANION.md) and [the personal routes](guides/paseos-por-shanghai.md). If it cannot open this repository, upload just those text files.
+Give the assistant [AI_COMPANION.md](AI_COMPANION.md) and [the personal routes in English](guides/shanghai-walks.md) or [Spanish](guides/paseos-por-shanghai.md). If it cannot open this repository, upload just those text files.
 
 > I have one Saturday in Shanghai. Adapt the People’s Square walk for the day and the Bund walk for the evening. Keep the Chinese names. Tell me what needs a reservation and flag anything you could not verify.
 
@@ -41,6 +47,6 @@ This is a travel companion, and that is all it is trying to be. It is free and i
 
 ## License
 
-Released under [CC BY 4.0](LICENSE). Use it, share it, build on it. Credit the guide and note your changes. Photographs in the web guide carry their own licenses and credits in its footer.
+Released under [CC BY 4.0](LICENSE). Use it, share it, build on it. Credit the guide and note your changes. Photographs retain their individual licenses and are credited in the guide’s footer. The scenes of Wukang, Pudong by bike and the People’s Park marriage market are labeled AI illustrations.
 
 *Maintained by José Tomás Corthorn ([github.com/jtcorthorn](https://github.com/jtcorthorn)). Built from years of walking the city.*
